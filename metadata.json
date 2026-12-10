@@ -1,0 +1,6 @@
+{
+  "name": "EV Hub",
+  "description": "Dedicated used electric vehicle marketplace, verified charging-point locator, and EV community platform guided by GarageWale Autotech Pvt. Ltd.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
